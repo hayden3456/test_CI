@@ -12,3 +12,6 @@ A simple image captcha genrator
 ![image](https://user-images.githubusercontent.com/39544459/137623915-1e837ada-f199-4513-a15d-ecbb969fd53e.png)
 
 ## *Mayur Singal*  
+
+## CI Test
+This line was added by automated CI testing on 2025-11-07
